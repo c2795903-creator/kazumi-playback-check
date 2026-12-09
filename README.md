@@ -1,6 +1,6 @@
 # Kazumi 可播放源筛选
 
-一个基于 [Kazumi](https://github.com/Predidit/Kazumi) 的非官方 Windows 改版，维护范围是播放源检测、起播失败处理和逐集弹幕。当前源码基于 Kazumi 提交 [61ba6d8](https://github.com/Predidit/Kazumi/commit/61ba6d8e26c32c2950a547ca966c3a8a3deec706)。
+一个基于 [Kazumi](https://github.com/Predidit/Kazumi) 的非官方 Windows 改版，维护范围是播放源检测、起播失败处理和逐集弹幕。当前改版的源码整理于 2026 年 12 月 9 日。当前源码基于 Kazumi 提交 [61ba6d8](https://github.com/Predidit/Kazumi/commit/61ba6d8e26c32c2950a547ca966c3a8a3deec706)。
 
 ## 功能
 
