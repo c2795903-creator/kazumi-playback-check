@@ -1,0 +1,15 @@
+dependency_overrides:
+  audio_service_mpris:
+    path: vendor/audio-service-mpris-d30b53fb7dbdd8f10ceda7447fe0a0218711a220
+  audio_service_win:
+    path: vendor/audio_service_win-8ad650c6eb487208b9861d44755c8e58db061c88
+  webview_windows:
+    path: vendor/flutter-webview-windows-2b3306d2bfb9f22cbb328743b60e547cf50f0c3c
+  desktop_webview_window:
+    path: vendor/linux_webview_window-2b25bd7ded5541eb0c03a752a9ca4777af0c4db9
+  media_kit:
+    path: vendor/media-kit-cd75bcfe94ba45ebb6f6b940c68e072d079aee14/media_kit
+  media_kit_video:
+    path: vendor/media-kit-cd75bcfe94ba45ebb6f6b940c68e072d079aee14/media_kit_video
+  ech_http:
+    path: vendor/ech_http

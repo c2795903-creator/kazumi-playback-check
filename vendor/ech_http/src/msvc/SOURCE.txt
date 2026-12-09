@@ -1,0 +1,3 @@
+Microsoft.Windows.SDK.CPP.x64 10.0.26100.9457
+https://www.nuget.org/packages/Microsoft.Windows.SDK.CPP.x64/10.0.26100.9457
+Library SHA256: 91e4575cb34d29a336e5b3123345d608954054fedaf33d085cd5f67e2ca84bfb

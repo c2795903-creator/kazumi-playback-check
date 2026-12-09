@@ -1,0 +1,22 @@
+[
+  [
+    "audio-service-mpris",
+    "d30b53fb7dbdd8f10ceda7447fe0a0218711a220"
+  ],
+  [
+    "audio_service_win",
+    "8ad650c6eb487208b9861d44755c8e58db061c88"
+  ],
+  [
+    "flutter-webview-windows",
+    "2b3306d2bfb9f22cbb328743b60e547cf50f0c3c"
+  ],
+  [
+    "linux_webview_window",
+    "2b25bd7ded5541eb0c03a752a9ca4777af0c4db9"
+  ],
+  [
+    "media-kit",
+    "cd75bcfe94ba45ebb6f6b940c68e072d079aee14"
+  ]
+]
